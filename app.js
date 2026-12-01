@@ -39,8 +39,7 @@ const page = document.body.dataset.page;
 const isActive = (key, sub) => key === page || (sub || []).some(([k]) => k === page);
 document.body.prepend(h("header", { className: "nav" },
   h("a", { className: "logo", href: "index.html" },
-    h("span", {}, h("b", { textContent: "Go" }), " Lab"),
-    h("small", { className: "meaning" }, h("b", { textContent: "G" }), "uidance ", h("span", { textContent: "&" }), " ", h("b", { textContent: "O" }), "perations")),
+    h("b", { textContent: "G" }), "uidance & ", h("b", { textContent: "O" }), "perations Lab"),
   h("nav", {}, MENU.map(([key, label, href, sub]) => sub
     ? h("div", { className: "dropdown" + (isActive(key, sub) ? " active" : "") },
         h("a", { href, textContent: label + " ▾" }),
