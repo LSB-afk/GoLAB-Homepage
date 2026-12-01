@@ -29,6 +29,25 @@ window.LAB = {
     education: [],   // { year, degree, school }
   },
 
+  // Notion(한글) → 사이트 영문 표기. Notion에 새 구성원/값이 생기면 여기에 추가.
+  en: {
+    names: {
+      "고은정": "Eunjeong Ko", "박지영": "Jiyoung Park", "전효원": "Hyowon Jeon",
+      "이승보": "Seungbo Lee", "이재형": "Jaehyung Lee", "이성재": "Seongjae Lee",
+    },
+    roles: {
+      "교수": "Professor", "석사과정 2년차": "M.S. Course (2nd year)", "석사과정 1년차": "M.S. Course (1st year)",
+      "연구원": "Researcher", "학부과정 4학년": "Undergraduate Researcher (Senior)",
+      "학부과정 3학년": "Undergraduate Researcher (Junior)", "학부과정 2학년": "Undergraduate Researcher (Sophomore)",
+      "졸업생": "Alumni",
+    },
+    text: {
+      "올라운더": "All-rounder", "수자원공사 인턴": "Intern, K-water (Korea Water Resources Corporation)",
+      "행정안전부 인턴": "Intern, Ministry of the Interior and Safety",
+      "빅데이터 분석, 모빌리티, ITS, 데이터 경제": "Big Data Analytics, Mobility, ITS, Data Economy",
+    },
+  },
+
   lectures: [],      // { period, title } — Lectures 페이지
 
   contact: {

@@ -91,3 +91,11 @@ footer { text-align:center; padding:2rem; color:var(--muted); font-size:.9rem; b
   .events { grid-template-columns:1fr; }
   .prof img, .prof .ph { width:100%; max-width:320px; }
 }
+
+/* Awards: 작은 원본 비율 이미지를 한 줄로 나열, 내용은 이미지 아래 */
+.awards { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:2rem 1.2rem; align-items:start; }
+.award { display:flex; flex-direction:column; gap:.2rem; font-size:.9rem; }
+.award img { width:100%; height:auto; display:block; margin-bottom:.5rem; border:1px solid var(--line); }
+.award .ph { width:100%; aspect-ratio:3/4; margin-bottom:.5rem; }
+.award strong { font-size:.95rem; line-height:1.35; }
+.award .prize { color:var(--accent); font-weight:700; }

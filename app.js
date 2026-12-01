@@ -20,6 +20,10 @@ const band = (title, ...kids) => h("section", { className: "band" }, h("div", { 
 const plain = (...kids) => h("section", { className: "plain" }, h("div", { className: "wrap" }, ...kids));
 const empty = (t = "내용 준비 중입니다.") => h("p", { className: "muted empty", textContent: t });
 const year = (d) => (d || "").slice(0, 4);
+const E = L.en || {};
+const enName = (n) => E.names?.[n] || n;
+const enRole = (r) => E.roles?.[r] || r;
+const enText = (t) => E.text?.[(t || "").trim()] || t;
 
 // ---------- 공통 헤더 (시립대 MoM Lab 메뉴 구조) ----------
 const MENU = [
@@ -29,7 +33,7 @@ const MENU = [
   ["publications", "Publications", "publications.html"],
   ["projects", "Projects", "projects.html"],
   ["lectures", "Lectures", "lectures.html"],
-  ["event", "Event", "event.html"],
+  ["events", "Event", "event.html", [["event", "Events", "event.html"], ["awards", "Awards", "awards.html"]]],
 ];
 const page = document.body.dataset.page;
 const isActive = (key, sub) => key === page || (sub || []).some(([k]) => k === page);
@@ -79,7 +83,7 @@ const PAGES = {
     main.append(plain(h("div", { className: "prof" }, photo(PN.photo, P.name), h("div", {},
       h("h2", { textContent: `Prof. ${P.name}` }),
       h("p", { className: "muted", textContent: `${P.nameKo} · ${P.title}` }),
-      PN.interests ? h("p", {}, h("b", { textContent: "Research Interests  " }), PN.interests) : null,
+      PN.interests ? h("p", {}, h("b", { textContent: "Research Interests  " }), enText(PN.interests)) : null,
       P.philosophy ? h("p", { textContent: P.philosophy }) : null,
       h("p", {}, "E-mail: ", h("a", { href: `mailto:${P.email}`, textContent: P.email }), " · Tel: ", P.tel)))));
     main.append(band("Experience", P.experience.length ? table(["Period", "Position", "Affiliation"], P.experience.map((e) => [e.period, e.position, e.affiliation])) : empty()));
@@ -97,7 +101,7 @@ const PAGES = {
     title("Alumni");
     const known = ["교수", "석사과정 2년차", "석사과정 1년차", "연구원", "학부과정 4학년", "학부과정 3학년", "학부과정 2학년"];
     const list = N.members.filter((m) => !known.includes(m.role));
-    main.append(plain(list.length ? h("div", { className: "people" }, list.map(person)) : empty("아직 등록된 졸업생이 없습니다.")));
+    main.append(plain(list.length ? h("div", { className: "people" }, list.map(person)) : empty("No alumni yet.")));
   },
 
   publications() {
@@ -141,10 +145,17 @@ const PAGES = {
         h("a", { className: "event-card", href: x.href }, photo(x.photos[0], x.title),
           h("strong", { textContent: x.title }), muted(period(dots(x.date), dots(x.dateEnd))))))));
     }
-    main.append(band("Awards", h("div", { className: "events" }, N.awards.map((a) =>
-      h("div", { className: "event-card" }, photo(a.photo, a.title),
-        h("strong", { textContent: `${a.title} — ${a.prize}` }),
-        muted(period(dots(a.date), dots(a.dateEnd))), muted(a.place), muted(a.members))))));
+  },
+
+  awards() {
+    title("Awards");
+    main.append(plain(N.awards.length ? h("div", { className: "awards" }, N.awards.map((a) =>
+      h("div", { className: "award" },
+        a.photo ? h("img", { src: a.photo, alt: a.title, loading: "lazy" }) : h("div", { className: "ph" }),
+        h("strong", { textContent: a.title }),
+        a.prize ? h("span", { className: "prize", textContent: a.prize }) : null,
+        muted(period(dots(a.date), dots(a.dateEnd))), muted(a.place), muted(a.members),
+        ...a.body.map((t) => h("p", { className: "small", textContent: t }))))) : empty()));
   },
 
   eventView() {
@@ -161,10 +172,10 @@ const PAGES = {
 };
 
 function person(m) {
-  return h("div", { className: "person" }, photo(m.photo, m.name),
-    h("strong", { textContent: m.name }),
+  return h("div", { className: "person" }, photo(m.photo, enName(m.name)),
+    h("strong", { textContent: enName(m.name) }),
     h("span", { textContent: "Hannam University" }),
-    muted(m.role), muted(m.interests), muted(m.history),
+    muted(enRole(m.role)), muted(enText(m.interests)), muted(enText(m.history)),
     m.contact ? h("a", { className: "muted", href: `mailto:${m.contact}`, textContent: m.contact }) : null);
 }
 
