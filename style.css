@@ -59,8 +59,8 @@ td { border-bottom:1px solid rgba(0,0,0,.05); }
 /* Students / Alumni */
 .people { display:grid; grid-template-columns:repeat(4, 1fr); gap:2.5rem 1.5rem; }
 .person { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.15rem; }
-/* 사진 크기를 줄이고 잘리지 않게: 같은 크기 칸에 원본 비율로 */
-.person img, .person .ph { width:100%; max-width:220px; aspect-ratio:3/4; object-fit:contain; background:#fff; margin-bottom:.6rem; }
+/* 같은 크기(5:6) 칸에 꽉 채움. 위쪽 기준이라 얼굴은 안 잘리고 배경 가장자리만 살짝 잘림 */
+.person img, .person .ph { width:100%; max-width:220px; aspect-ratio:5/6; object-fit:cover; object-position:50% 0; margin-bottom:.6rem; }
 .person strong { font-size:1.15rem; }
 .person a.muted { font-size:.85rem; word-break:break-all; }
 
