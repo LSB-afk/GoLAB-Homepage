@@ -12,8 +12,7 @@ img { max-width:100%; }
 .nav { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center; gap:1rem;
   padding:.7rem 2rem; background:#fff; border-bottom:1px solid var(--line); }
 .logo { display:flex; flex-direction:column; font-size:1.25rem; line-height:1.15; text-decoration:none; }
-.logo-row { display:flex; align-items:center; gap:.25rem; }
-.go-mark { height:1.6rem; width:auto; display:block; }
+.logo > span > b { color:var(--accent); }
 .meaning { margin:0; font-size:.68rem; letter-spacing:.04em; color:var(--muted); }
 .meaning b { color:var(--accent); }
 .meaning span { margin:0 .3rem; }
