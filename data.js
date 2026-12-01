@@ -24,10 +24,16 @@ window.LAB = {
     title: "Department of Big Data Application · Hannam University",
     email: "eunjeong.ko@hnu.kr",
     tel: "042-629-7654",
+    philosophy: "",  // 연구 철학 (비어 있으면 표시 안 함)
+    experience: [],  // { period, position, affiliation }
+    education: [],   // { year, degree, school }
   },
+
+  lectures: [],      // { period, title } — Lectures 페이지
 
   contact: {
     email: "",
+    mapQuery: "한남대학교 계의돈기념관",
     address: "Goethe Hall, Hannam University, 70 Hannam-ro, Daedeok-gu, Daejeon 34430, Republic of Korea (060101)",
     addressKo: "대전광역시 대덕구 한남로 70 한남대학교 계의돈기념관 060101",
     links: [
