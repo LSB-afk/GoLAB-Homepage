@@ -34,6 +34,8 @@ window.LAB = {
     names: {
       "고은정": "Eunjeong Ko", "박지영": "Jiyoung Park", "전효원": "Hyowon Jeon",
       "이승보": "Seungbo Lee", "이재형": "Jaehyung Lee", "이성재": "Seongjae Lee",
+      "장재홍": "Jaehong Jang", "김예원": "Yewon Kim", "이동섭": "Dongseop Lee",
+      "성하윤": "Hayun Seong", "함승주": "Seungju Ham",
     },
     roles: {
       "교수": "Professor", "석사과정 2년차": "M.S. Course (2nd year)", "석사과정 1년차": "M.S. Course (1st year)",
@@ -45,6 +47,22 @@ window.LAB = {
       "올라운더": "All-rounder", "수자원공사 인턴": "Intern, K-water (Korea Water Resources Corporation)",
       "행정안전부 인턴": "Intern, Ministry of the Interior and Safety",
       "빅데이터 분석, 모빌리티, ITS, 데이터 경제": "Big Data Analytics, Mobility, ITS, Data Economy",
+      // Awards — 대회명
+      "경영정보학회: 피지컬AI 경진대회": "Korea Society of MIS: Physical AI Competition",
+      "2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회": "2026 Daejeon Startup One Club AI Vibe Coding Idea Competition",
+      "AI 프로젝트 경진대회": "AI Project Competition",
+      "모두의창업 대학리그: 전국리그": "Startup for All University League: National League",
+      "국토교통서비스발굴경연 수상": "Land, Infrastructure & Transport Service Discovery Contest",
+      "SL프로젝트 경진대회": "SL Project Competition",
+      "[DACON] JB금융그룹-Challenge": "[DACON] JB Financial Group Fin:AI Challenge",
+      "2026 바이브코딩 공모전": "2026 Vibe Coding Contest",
+      "모두의창업 2차 2라운드": "Startup for All: 2nd Phase, Round 2",
+      // Awards — 상
+      "금상": "Gold Prize", "동상": "Bronze Prize", "최우수상": "Grand Prize", "우수상": "Excellence Award",
+      "장려상": "Honorable Mention", "창의상": "Creativity Award", "입선": "Finalist", "1등": "1st Place", "선정": "Selected",
+      // Awards — 장소
+      "연세대학교": "Yonsei University", "한남대학교": "Hannam University", "부산대학교": "Pusan National University",
+      "판교": "Pangyo", "JB금융그룹": "JB Financial Group", "KEG 교육그룹": "KEG Education Group",
     },
   },
 

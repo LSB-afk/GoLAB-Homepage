@@ -149,13 +149,12 @@ const PAGES = {
 
   awards() {
     title("Awards");
+    const names = (t) => (t || "").split(",").map((n) => enName(n.trim())).filter(Boolean).join(", ");
     main.append(plain(N.awards.length ? h("div", { className: "awards" }, N.awards.map((a) =>
-      h("div", { className: "award" },
-        a.photo ? h("img", { src: a.photo, alt: a.title, loading: "lazy" }) : h("div", { className: "ph" }),
-        h("strong", { textContent: a.title }),
-        a.prize ? h("span", { className: "prize", textContent: a.prize }) : null,
-        muted(period(dots(a.date), dots(a.dateEnd))), muted(a.place), muted(a.members),
-        ...a.body.map((t) => h("p", { className: "small", textContent: t }))))) : empty()));
+      h("div", { className: "award" }, photo(a.photo, enText(a.title)),
+        h("strong", { textContent: enText(a.title) }),
+        a.prize ? h("span", { className: "prize", textContent: enText(a.prize) }) : null,
+        muted(period(dots(a.date), dots(a.dateEnd))), muted(enText(a.place)), muted(names(a.members))))) : empty()));
   },
 
   eventView() {
