@@ -21,12 +21,24 @@ window.LAB = {
   professor: {
     name: "Eunjeong Ko",
     nameKo: "고은정",
-    title: "Department of Big Data Application · Hannam University",
+    title: "Assistant Professor · Department of Big Data Application · Hannam University",
     email: "eunjeong.ko@hnu.kr",
     tel: "042-629-7654",
-    philosophy: "",  // 연구 철학 (비어 있으면 표시 안 함)
-    experience: [],  // { period, position, affiliation }
-    education: [],   // { year, degree, school }
+    scholar: "https://scholar.google.com/citations?user=20hG5M0AAAAJ",
+    // 연구 소개 (논문 목록 기반 초안 — 교수님 검토 필요)
+    philosophy: [
+      "Transportation systems are increasingly shaped by the interplay between human drivers, automated vehicles, and the data infrastructures that observe them. Our research is grounded in the premise that large-scale, heterogeneous mobility data—vehicle trajectories, probe and smart-card records, drone imagery, and survey responses—can be translated into rigorous evidence for the design and operation of safer and more efficient road networks.",
+      "Building on traffic flow theory and microscopic driving-behavior analysis, the laboratory investigates how drivers and automated vehicles make decisions in critical road segments such as freeway merges, work zones, and signalized corridors. Prior work has examined work-zone capacity and delay estimation, emergency-vehicle and transit signal priority, and a game-theoretic decision-making model with probabilistic payoffs for vehicle interactions. In parallel, we study shifts in travel behavior and the adoption of emerging services—including the impact of the COVID-19 pandemic on travel patterns, Mobility-as-a-Service, and shared micro-electric vehicles—as well as safety issues concerning older drivers and children’s protection zones.",
+      "By integrating statistical modeling, machine learning, and simulation, the Go Lab aims to provide data-driven guidance for transportation operations and policy, and to prepare students to address real-world mobility problems with analytical depth and practical relevance.",
+    ],
+    experience: [
+      { period: "Mar 2025 – present", position: "Assistant Professor", affiliation: "Department of Big Data Application, Hannam University" },
+    ],
+    education: [
+      { year: "2024", degree: "Ph.D.", school: "KAIST, Cho Chun Shik Graduate School of Mobility (Advisor: Prof. Kitae Jang) — Dissertation: “A Game-theoretic Decision-making Model with Probabilistic Payoffs in Vehicle Interactions”" },
+      { year: "", degree: "M.S.", school: "KAIST (Transportation Engineering)" },
+      { year: "2016", degree: "B.S.", school: "Keimyung University, Department of Transportation Engineering" },
+    ],
   },
 
   // Notion(한글) → 사이트 영문 표기. Notion에 새 구성원/값이 생기면 여기에 추가.
@@ -66,7 +78,11 @@ window.LAB = {
     },
   },
 
-  lectures: [],      // { period, title } — Lectures 페이지
+  lectures: [       // { period, title } — Lectures 페이지 (출처: 한남대 2026 교육과정편람 담당과목)
+    { period: "2025 – present", title: "Data Mining" },
+    { period: "2025 – present", title: "Advanced R Programming" },
+    { period: "2025 – present", title: "Applied Python Programming" },
+  ],
 
   contact: {
     email: "",

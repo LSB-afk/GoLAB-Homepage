@@ -80,12 +80,14 @@ const PAGES = {
   supervisor() {
     title("Supervisor");
     const P = L.professor, PN = N.members.find((m) => m.role === "교수") || {};
+    const paras = [].concat(P.philosophy || []);
     main.append(plain(h("div", { className: "prof" }, photo(PN.photo, P.name), h("div", {},
       h("h2", { textContent: `Prof. ${P.name}` }),
-      h("p", { className: "muted", textContent: `${P.nameKo} · ${P.title}` }),
+      h("p", { className: "muted", textContent: P.title }),
       PN.interests ? h("p", {}, h("b", { textContent: "Research Interests  " }), enText(PN.interests)) : null,
-      P.philosophy ? h("p", { textContent: P.philosophy }) : null,
-      h("p", {}, "E-mail: ", h("a", { href: `mailto:${P.email}`, textContent: P.email }), " · Tel: ", P.tel)))));
+      h("p", {}, "E-mail: ", h("a", { href: `mailto:${P.email}`, textContent: P.email }), " · Tel: ", P.tel,
+        P.scholar ? [" · ", link(P.scholar, "Google Scholar")] : null),
+      ...paras.map((t) => h("p", { className: "statement", textContent: t }))))));
     main.append(band("Experience", P.experience.length ? table(["Period", "Position", "Affiliation"], P.experience.map((e) => [e.period, e.position, e.affiliation])) : empty()));
     main.append(band("Education", P.education.length ? table(["Year", "Degree", "University"], P.education.map((e) => [e.year, e.degree, e.school])) : empty()));
   },
