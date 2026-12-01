@@ -53,7 +53,7 @@ window.NOTION = {
  "publications": [
   {
    "title": "Comparing Willingness to Pay for Micro-electric Vehicle Sharing Services by Usage Intention",
-   "authors": "Kim, G., Shim, J., Jung., H., and Ko, E.",
+   "authors": "Kim, G., Shim, J., Jung, H., and Ko, E.",
    "venue": "2026 ITS World Congress",
    "pages": "",
    "date": "2026-10-19",
@@ -64,7 +64,7 @@ window.NOTION = {
   },
   {
    "title": "Understanding Freeway Crash Patterns under Different Traffic Conditions",
-   "authors": "Lee, J., Park, M., Jung., H., and Ko, E.",
+   "authors": "Lee, J., Park, M., Jung, H., and Ko, E.",
    "venue": "2026 ITS World Congress",
    "pages": "",
    "date": "2026-10-19",
@@ -97,8 +97,8 @@ window.NOTION = {
   },
   {
    "title": "Willingness to Pay for Micro-Electric Vehicle Sharing Service: A Comparative Approach Using Direct and Indirect Measures",
-   "authors": "Kim, G., Shim, J., Jung., H., and Ko, E.",
-   "venue": "The 15th Asia-Pacific Conference on Transportation and the Environment(APTE 2026)",
+   "authors": "Kim, G., Shim, J., Jung, H., and Ko, E.",
+   "venue": "The 15th Asia-Pacific Conference on Transportation and the Environment (APTE 2026)",
    "pages": "",
    "date": "2026-07-08",
    "dateEnd": "2026-07-10",
@@ -294,7 +294,7 @@ window.NOTION = {
    "publisher": "한국ITS학회"
   },
   {
-   "title": "스마트 모빌리티의 미래: 최신 통향과 미래 발전 전략",
+   "title": "스마트 모빌리티의 미래: 최신 동향과 미래 발전 전략",
    "authors": "고은정, 김준석, 장기태",
    "venue": "한국ITS학회",
    "pages": "",
@@ -339,7 +339,7 @@ window.NOTION = {
   },
   {
    "title": "Estimation of spatiotemporal travel speed based on probe vehicles in mixed traffic flow",
-   "authors": "Kim, J. Kim, W., Ko, E., Kang, Y., and Kim, H",
+   "authors": "Kim, J., Kim, W., Ko, E., Kang, Y., and Kim, H.",
    "venue": "Electronic Research Archive",
    "pages": "Vol. 32, No. 1, 317-331",
    "date": "2023-12-25",
@@ -349,9 +349,9 @@ window.NOTION = {
    "publisher": "AIMS Press"
   },
   {
-   "title": "자율 주행 조건에서의 차량 협력과 경쟁: 개념 증명 연구 Vehicle Cooperation versus Competition under Autonomated Drving Conditions: A Proof-of-Concept Study",
+   "title": "자율 주행 조건에서의 차량 협력과 경쟁: 개념 증명 연구 Vehicle Cooperation versus Competition under Automated Driving Conditions: A Proof-of-Concept Study",
    "authors": "노치우, 이유진, 김주영, 고은정, 장기태, 소재현",
-   "venue": "대한교통학회&대한 국토·도시계획학회 공동학술대회",
+   "venue": "대한교통학회 & 대한국토·도시계획학회 공동학술대회",
    "pages": "",
    "date": "2023-10-12",
    "dateEnd": "",
@@ -503,7 +503,7 @@ window.NOTION = {
    "publisher": "Wiley/Hindawi"
   },
   {
-   "title": "Factor Influencing Intention to Use Mobility as a Service: Case Study of Gyenggi Province, Korea",
+   "title": "Factor Influencing Intention to Use Mobility as a Service: Case Study of Gyeonggi Province, Korea",
    "authors": "Ko, E., Kwon, Y., Son, W., Kim, J., and Kim, H.",
    "venue": "Sustainability",
    "pages": "Vol. 14, No. 1, 218",
@@ -802,7 +802,7 @@ window.NOTION = {
    "title": "실험실특화창업",
    "start": "2026-04-27",
    "end": "2026-12-31",
-   "role": "지도교수: 고은정 - 학부생: 이승보이성재이재형김예원",
+   "role": "지도교수: 고은정 - 학부생: 이승보, 이성재, 이재형, 김예원",
    "status": "",
    "orgLogo": ""
   }
@@ -1111,27 +1111,27 @@ window.NOTION = {
   {
    "date": "2026-11-09",
    "presenters": "이승보,장재홍",
-   "title": "[연구 발표] 사용자 만족과 방문 분산의 균형을 고려한 방문 코스 추천 방법 + Effect of Elevation Data Source on Wheelchair Routing in OpenStreetMap Pedestrian Networks"
+   "title": "[연구발표] 사용자 만족과 방문 분산의 균형을 고려한 방문 코스 추천 방법 + Effect of Elevation Data Source on Wheelchair Routing in OpenStreetMap Pedestrian Networks"
   },
   {
    "date": "2026-10-06",
    "presenters": "함승주,이성재",
-   "title": "[연구 발표] 드론 궤적자료를 활용한 TTC-PET의 특성 및 비교 + 서울시 토지이용 특성에 따른 서울시 공공자전거 OD 시간대별 이용 패턴 분석"
+   "title": "[연구발표] 드론 궤적자료를 활용한 TTC-PET의 특성 및 비교 + 서울시 토지이용 특성에 따른 서울시 공공자전거 OD 시간대별 이용 패턴 분석"
   },
   {
    "date": "2026-09-29",
    "presenters": "함승주,박지영",
-   "title": "[연구 발표] 드론 궤적자료를 활용한 TTC–PET 극단 모형 분석 + Analyzing Factors Associated with Elderly Driver Crashes Using Hybrid Machine Learning-Statistical Model"
+   "title": "[연구발표] 드론 궤적자료를 활용한 TTC–PET 극단 모형 분석 + Analyzing Factors Associated with Elderly Driver Crashes Using Hybrid Machine Learning-Statistical Model"
   },
   {
    "date": "2026-09-23",
    "presenters": "이동섭, 박건민",
-   "title": "[연구 발표] 비사고성 돌발상황을 활용한 서울시 도로망의 구조적 취약성 분석 + 대기행렬을 고려한 GLOSA의 적용률에 따른 교통성능 및 차량 유형별 비배출성 상대지수 분석"
+   "title": "[연구발표] 비사고성 돌발상황을 활용한 서울시 도로망의 구조적 취약성 분석 + 대기행렬을 고려한 GLOSA의 적용률에 따른 교통성능 및 차량 유형별 비배출성 상대지수 분석"
   },
   {
    "date": "2026-09-15",
    "presenters": "김가경, 진동준",
-   "title": "[연구 발표] 뉴욕시 혼잡통행료 시행에 따른 택시·라이드헤일링의\n공간적 수요 전이와 비대칭적 요금 전가 + 그래프 신경망을 이용한 GPS 궤적 기반 교통수단 분류"
+   "title": "[연구발표] 뉴욕시 혼잡통행료 시행에 따른 택시·라이드헤일링의 공간적 수요 전이와 비대칭적 요금 전가 + 그래프 신경망을 이용한 GPS 궤적 기반 교통수단 분류"
   },
   {
    "date": "2026-09-07",
@@ -1146,12 +1146,12 @@ window.NOTION = {
   {
    "date": "2026-07-02",
    "presenters": "박건민, 한정우, 김가경",
-   "title": "[연구 발표] 배출가스 및 비배출성 오염물질을 고려한 차량유형별 GLOSA 전략 효과 분석 + A Personalized Route Generation Method Based on Inverse Reinforcement Learning Considering Driver’s Trip Purpose + Willingness to Pay for Micro-Electric Vehicle Sharing Service: A Comparative Approach Using Direct and Indirect Measures"
+   "title": "[연구발표] 배출가스 및 비배출성 오염물질을 고려한 차량유형별 GLOSA 전략 효과 분석 + A Personalized Route Generation Method Based on Inverse Reinforcement Learning Considering Driver’s Trip Purpose + Willingness to Pay for Micro-Electric Vehicle Sharing Service: A Comparative Approach Using Direct and Indirect Measures"
   },
   {
    "date": "2026-06-24",
    "presenters": "진동준, 박건민, 박지영",
-   "title": "[연구발표] 배출가스 및 비배출성 오염물질을 고려한 차량유형별 GLOSA 전략 효과 분석 + 고령운전자교통사고 영향요인비교 분석 + 버스–승용차 오분류 완화를 위한 정차 패턴 기반 GPS 궤적 교통수단 분류"
+   "title": "[연구발표] 배출가스 및 비배출성 오염물질을 고려한 차량유형별 GLOSA 전략 효과 분석 + 고령운전자 교통사고 영향요인 비교 분석 + 버스–승용차 오분류 완화를 위한 정차 패턴 기반 GPS 궤적 교통수단 분류"
   },
   {
    "date": "2026-06-10",
@@ -1181,7 +1181,7 @@ window.NOTION = {
   {
    "date": "2026-05-07",
    "presenters": "장재홍, 박건민",
-   "title": "[연구주제발표] 데이터 희소 OSM 환경에서의 휠체어 통행 경로 생성 방법론 (ITS 2026 춘계) +  데이터 희소 OSM 환경에서의 휠체어 통행 경로 생성 방법론 (연구 준비 단계)"
+   "title": "[연구주제발표] 데이터 희소 OSM 환경에서의 휠체어 통행 경로 생성 방법론 (ITS 2026 춘계) + 데이터 희소 OSM 환경에서의 휠체어 통행 경로 생성 방법론 (연구 준비 단계)"
   },
   {
    "date": "2026-04-08",

@@ -20,6 +20,35 @@ COLL = {  # collection id → 용도
 }
 IMG_DIR = "img/notion"
 
+# Notion 원본 오탈자 교정 (Notion을 직접 고치면 해당 줄은 지워도 됨)
+FIXES = {
+    "Jung., H.": "Jung, H.",
+    "Kim, J. Kim, W.,": "Kim, J., Kim, W.,",
+    "and Kim, H": "and Kim, H.",
+    "Environment(APTE 2026)": "Environment (APTE 2026)",
+    "Gyenggi": "Gyeonggi",
+    "Autonomated Drving": "Automated Driving",
+    "최신 통향": "최신 동향",
+    "대한교통학회&대한 국토·도시계획학회": "대한교통학회 & 대한국토·도시계획학회",
+    "고령운전자교통사고 영향요인비교 분석": "고령운전자 교통사고 영향요인 비교 분석",
+    "[연구 발표]": "[연구발표]",
+    "+  ": "+ ",
+    "라이드헤일링의\n": "라이드헤일링의 ",
+    "학부생: 이승보이성재이재형김예원": "학부생: 이승보, 이성재, 이재형, 김예원",
+}
+
+
+def fix(v):
+    if isinstance(v, str):
+        for a, b in FIXES.items():
+            v = v.replace(a, b)
+        return v.replace("Kim, H..", "Kim, H.")  # "and Kim, H." 원래 마침표 있던 경우 중복 방지
+    if isinstance(v, list):
+        return [fix(x) for x in v]
+    if isinstance(v, dict):
+        return {k: fix(x) for k, x in v.items()}
+    return v
+
 blocks, collections, views = {}, {}, {}
 
 
@@ -264,7 +293,7 @@ def build(rows):
 
 
 if __name__ == "__main__":
-    data = build(fetch_all())
+    data = fix(build(fetch_all()))
     with open("notion-data.js", "w", encoding="utf-8") as f:
         f.write("// 자동 생성 파일 — 직접 수정하지 말고 scripts/notion_sync.py 를 다시 실행하세요.\n")
         f.write("window.NOTION = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")

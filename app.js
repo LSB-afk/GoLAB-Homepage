@@ -18,7 +18,7 @@ const muted = (t) => t ? h("span", { className: "muted", textContent: t }) : nul
 const link = (url, label) => h("a", { href: url, target: "_blank", rel: "noopener", textContent: label });
 const band = (title, ...kids) => h("section", { className: "band" }, h("div", { className: "wrap" }, h("h2", { textContent: title }), ...kids));
 const plain = (...kids) => h("section", { className: "plain" }, h("div", { className: "wrap" }, ...kids));
-const empty = (t = "내용 준비 중입니다.") => h("p", { className: "muted empty", textContent: t });
+const empty = (t = "Coming soon.") => h("p", { className: "muted empty", textContent: t });
 const year = (d) => (d || "").slice(0, 4);
 const E = L.en || {};
 const enName = (n) => E.names?.[n] || n;
@@ -148,10 +148,10 @@ const PAGES = {
       ...N.events.map((e, i) => ({ ...e, href: `event-view.html?type=events&i=${i}` })),
       ...N.news.map((n, i) => ({ ...n, date: n.date.match(/\d{4}/) ? newsDate(n.date) : "", photos: [n.cover, ...n.photos].filter(Boolean), href: `event-view.html?type=news&i=${i}` })),
     ].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    for (const [y, list] of Object.entries(Object.groupBy(items, (x) => year(x.date) || "기타")).sort((a, b) => b[0].localeCompare(a[0]))) {
+    for (const [y, list] of Object.entries(Object.groupBy(items, (x) => year(x.date) || "Others")).sort((a, b) => b[0].localeCompare(a[0]))) {
       main.append(plain(h("h2", { className: "year", textContent: y }), h("div", { className: "events" }, list.map((x) =>
-        h("a", { className: "event-card", href: x.href }, photo(x.photos[0], x.title),
-          h("strong", { textContent: x.title }), muted(period(dots(x.date), dots(x.dateEnd))))))));
+        h("a", { className: "event-card", href: x.href }, photo(x.photos[0], enText(x.title)),
+          h("strong", { textContent: enText(x.title) }), muted(period(dots(x.date), dots(x.dateEnd))))))));
     }
   },
 
@@ -168,13 +168,14 @@ const PAGES = {
   eventView() {
     const q = new URLSearchParams(location.search);
     const x = (N[q.get("type")] || [])[Number(q.get("i"))];
-    if (!x) { title("Event"); main.append(plain(empty("항목을 찾을 수 없습니다."))); return; }
-    title(x.title);
+    if (!x) { title("Event"); main.append(plain(empty("Item not found."))); return; }
+    title(enText(x.title));
+    const d = x.date && !/^\d{4}-/.test(x.date) ? newsDate(x.date) : x.date;
     main.append(plain(
-      h("p", { className: "center muted", textContent: [x.date && !x.date.match(/\d{4}-/) ? x.date : period(dots(x.date), dots(x.dateEnd)), x.place].filter(Boolean).join(" · ") }),
-      ...(x.body || []).map((t) => h("p", { textContent: t })),
-      h("div", { className: "gallery" }, [x.cover, ...(x.photos || [])].filter(Boolean).map((src) => photo(src, x.title))),
-      h("p", { className: "center" }, h("a", { className: "btn", href: "event.html", textContent: "← Event 목록" }))));
+      h("p", { className: "center muted", textContent: [period(dots(d), dots(x.dateEnd)), enText(x.place)].filter(Boolean).join(" · ") }),
+      ...(x.body || []).map((t) => h("p", { textContent: enText(t) })),
+      h("div", { className: "gallery" }, [x.cover, ...(x.photos || [])].filter(Boolean).map((src) => photo(src, enText(x.title)))),
+      h("p", { className: "center" }, h("a", { className: "btn", href: "event.html", textContent: "← Back to Events" }))));
   },
 };
 
