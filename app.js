@@ -95,7 +95,14 @@ const PAGES = {
     title("Students");
     const ORDER = ["석사과정 2년차", "석사과정 1년차", "연구원", "학부과정 4학년", "학부과정 3학년", "학부과정 2학년"];
     const list = N.members.filter((m) => ORDER.includes(m.role)).sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role));
-    main.append(plain(list.length ? h("div", { className: "people" }, list.map(person)) : empty()));
+    const groups = [
+      ["M.S. Students", list.filter((m) => m.role.startsWith("석사"))],
+      ["Undergraduate Research Students", list.filter((m) => !m.role.startsWith("석사"))],
+    ];
+    for (const [name, people] of groups) {
+      if (people.length) main.append(plain(h("h2", { className: "year", textContent: name }), h("div", { className: "people" }, people.map(person))));
+    }
+    if (!list.length) main.append(plain(empty()));
   },
 
   alumni() {

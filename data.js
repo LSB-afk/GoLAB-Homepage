@@ -51,7 +51,7 @@ window.LAB = {
     },
     roles: {
       "교수": "Professor", "석사과정 2년차": "M.S. Course (2nd year)", "석사과정 1년차": "M.S. Course (1st year)",
-      "연구원": "Researcher", "학부과정 4학년": "Undergraduate Researcher (Senior)",
+      "연구원": "Undergraduate Researcher", "학부과정 4학년": "Undergraduate Researcher (Senior)",
       "학부과정 3학년": "Undergraduate Researcher (Junior)", "학부과정 2학년": "Undergraduate Researcher (Sophomore)",
       "졸업생": "Alumni",
     },
